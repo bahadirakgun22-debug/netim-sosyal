@@ -26,4 +26,8 @@ Bölge zaman aşımına uğrarsa (ör. EU) betik global uç noktaya geçer.
 
 ## Kullanım 1 (2026-12-07)
 Aynı ayarla üretildi: ses `Achird`, ham süre 58,2 sn → kırpma sonrası 57,9 sn, kurgu 55,0 sn.
-Doğrulamada satırlar anlamca tuttu; küçük farklar: "Şimdi kartı" → "Şimdiki kartı" (s3a), tırnak/nokta farkları (s6a, s6b).
+Doğrulamada satırlar anlamca tuttu. s3a ("Şimdi kartı …") ilk üretimde "Şimdiki kartı" okundu; yalnız o satır aynı ses ve düz metinle yeniden üretildi (yönergesiz; kısa tek satırda yönerge sesli okunuyor), kesildi ve doğrulandı. Diğer satırlar değişmedi.
+
+## Bilinen tuzak
+Kısa tek satırda yönerge ("Read the following Turkish text aloud…") sesli okunabiliyor; toplu metinde olmuyor. Tek satır gerekiyorsa düz metin kullan ve yazıya döktürerek doğrula.
+Modelin kuyruğunda ~0,1 sn'lik bir patlama oluyor; konuşmadan sonraki ilk uzun duraklamada kes.
