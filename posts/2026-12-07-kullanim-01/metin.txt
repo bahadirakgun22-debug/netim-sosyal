@@ -1,12 +1,12 @@
-KULLANIM 1 — ANA EKRAN TURU (55 sn, 1080x1920)
+KULLANIM 1 — ANA EKRAN TURU (56 sn, 1080x1920)
 
 SES METNİ (alt yazı ile aynı):
-Netim'i açınca ilk gördüğün ekran burası. Kısaca bakalım. En üstte sınavına kaç gün kaldığını görürsün. Sağda mesajların ve profilin var. Şimdi kartı bugün ilk ne yapacağını söyler. Yanlış yaptığın sorular tekrar için burada bekler. Altında on soruluk Mini Test var; sekiz dakikada biter. Planım, Derslerim, Analiz ve Deneme'ye buradan tek dokunuşla geçersin. Her birini ayrı bir bölümde anlatacağız. Bu hafta kartı haftalık soru hedefini ve hangi gün çalıştığını gösterir. Oklarla önceki haftalara bakabilirsin. Bugünün planı'nda planın ve görevlerin tek listede. Bitirince 'Bitirdim'e dokun; yeni görevi 'Görev ekle' ile koyarsın. Yanlış kartı son iki haftada en çok zorlandığın konuları gösterir. 'Çöz' ile o konuya dön. Sıradaki bölümde Planım'ı anlatacağız. Denemeyle başla.
+Netim'i açınca ilk gördüğün ekran burası. Kısaca bakalım. En üstte sınavına kaç gün kaldığını görürsün. Sağda mesajların ve profilin var. Şimdi kartı bugün ilk ne yapacağını söyler. Yanlış yaptığın sorular tekrar için burada bekler. Altında on soruluk Mini Test var; sekiz dakikada biter. Planım, Derslerim, Analiz ve Deneme'ye buradan tek dokunuşla geçersin. Her birini ayrı bir bölümde anlatacağız. Bu hafta kartı haftalık soru hedefini ve hangi gün çalıştığını gösterir. Oklarla önceki haftalara bakabilirsin. Bugünün planı'nda planın ve görevlerin tek listede. Bitirince 'Bitirdim'e dokun; yeni görevi 'Görev ekle' ile koyarsın. Yanlış kartı son iki haftada en çok zorlandığın konuları gösterir. 'Çöz' ile o konuya dön. Sıradaki bölümde Planım'ı anlatacağız. Yedi günlük ücretsiz denemeyle başla.
 
 ÖNERİLEN AÇIKLAMA:
 Netim'i açınca ilk gördüğün ekran: ana ekran.
 Bugün ne çalışacağın, haftan ve yanlışların tek sayfada.
-Sıradaki bölümde Planım'a bakacağız.
+7 günlük ücretsiz denemeyle başla; sıradaki bölüm Planım.
 Sen güne hangi dersle başlıyorsun?
 
 #yks #lgs
