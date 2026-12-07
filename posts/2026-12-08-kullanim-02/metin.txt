@@ -1,16 +1,16 @@
-KULLANIM 2 — PLANIM (55 sn, 1080x1920, erkek ses)
+KULLANIM 2 — PLANIM v3 (58 sn, 1080x1920, erkek ses; güncel dosya video-v3.mp4)
 
-SES METNİ (alt yazı ile aynı):
-Netim'de planını Planım ekranından yapıyorsun. Ana sayfada Planım'a dokun. Hafta görünümünde günlerini görürsün. Seçtiğin güne atanan konu burada; bitirince Bitirdim'e dokun. Altta ayın konuları ve ilerleme çubuğu var. Güne ata ile Pazartesi'den Pazar'a bir gün seç. Ay görünümünde kaç konunun bittiğini görürsün. Planlanmamış sekmesinde konuları seçip ayına ekle. Ana sayfadaki Görev ekle ile çalışma da koyabilirsin. Tür seç: Soru, Konu, Tekrar, Deneme ya da Not. Sonra ders, konu ve günleri seç. Bitirdiğin görevde Bitirdim'e dokun. Planını bugün kur. Yedi günlük ücretsiz denemeyle başla.
+SES METNİ:
+Netim'de plan üç adımda kurulur. Önce konularını aylara dağıt. Planlanmamış sekmesinde konunu seç, ayını belirle. Sonra o ay içinde konularını günlere planla. Ay sekmesinde konuna dokun, Güne ata ile gününü seç. Planladığın günde biten konunu Bitirdim ile işaretle. Planına ek olarak günlere görev de atayabilirsin: soru, tekrar, deneme. Ana sayfada haftanın tamamını görevlerinle birlikte görür, buradan yönetirsin. Neyi, ne zaman çalışacağına birlikte karar verelim. Yedi günlük ücretsiz denemeyle başla.
 
 ÖNERİLEN AÇIKLAMA:
-Haftanı kafanda tutmak yerine Netim'de Planım'a yaz.
-Konuları aya ekle, istediğin güne ata.
-Hafta ve Ay görünümünde kaç konunun bittiğini gör.
-Görev ekle ile soru, konu, tekrar ya da deneme koy.
-Bitirdiğinde Bitirdim'e dokun.
-7 günlük ücretsiz denemeyle başla.
-Bilgisayardan: app.netimapp.com
-Sen haftanı hangi dersle açıyorsun?
+Netim'de plan üç adımda kurulur.
+1) Konularını aylara dağıt.
+2) O ay içinde günlere planla, bitince Bitirdim'e dokun.
+3) Güne görev ekle: soru, tekrar, deneme.
+Haftanın tamamını ana sayfadan gör ve yönet.
+Neyi, ne zaman çalışacağına birlikte karar verelim.
+7 günlük ücretsiz denemeyle başla. Web: app.netimapp.com
+Sen bu hafta hangi konuyu bitireceksin?
 
 #yks #lgs
