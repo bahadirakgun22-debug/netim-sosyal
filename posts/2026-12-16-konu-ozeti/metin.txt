@@ -1,0 +1,15 @@
+Üslü sayılarda 5 kural, örnekleriyle.
+
+1) Çarpma: üsler toplanır. 2³ · 2⁴ = 2⁷ = 128
+2) Bölme: üsler çıkarılır. 2⁵ / 2² = 2³ = 8
+3) Üssün üssü: üsler çarpılır. (3²)³ = 3⁶ = 729
+4) Sıfırıncı kuvvet: 5⁰ = 1 (taban 0 olmamalı)
+5) Negatif üs: ters çevir. 5⁻² = 1/25
+
+3. sayfada sık yapılan 3 hata var. Hangisinde yanlış yapıyorsun? Yoruma yaz.
+Deneme öncesi bakmak için kaydet.
+
+Yanlışlarını Netim'e kaydet; Yanlış kartı ve aralıklı tekrar sana geri getirsin. Denemeni girerek başla.
+Sorun mu var? Profildeki "Mesaj" tuşuna yaz.
+
+#yks #tyt #lgs
