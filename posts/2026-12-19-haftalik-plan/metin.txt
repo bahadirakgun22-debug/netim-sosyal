@@ -1,0 +1,16 @@
+Haftanın hesabını 3 satırda kapat.
+
+Cumartesi, yeni haftaya geçmeden önce kendine üç şey sor:
+1) Planladığım: Bu hafta kaç iş yazdım?
+2) Yaptığım: Bunların kaçını bitirdim?
+3) Kalan: Yarım kalan iş hangisi, neden yarım kaldı?
+
+Yarım kalan işe üç seçenek var: gelecek haftaya taşı, ikiye bölüp küçült ya da işe yaramıyorsa bırak.
+
+Bu hafta kaç işi bitirdin? Yoruma sayı yaz.
+Haftanın hesabını kapatırken bakmak için kaydet.
+
+Netim'de planını kur, çalışmanı gir; yanlışlarını Yanlış kartı ve aralıklı tekrarla geri getir. Denemeni girerek başla.
+Sorun mu var? Profildeki "Mesaj" tuşuna yaz.
+
+#yks #tyt #lgs
