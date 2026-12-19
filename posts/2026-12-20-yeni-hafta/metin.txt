@@ -1,0 +1,14 @@
+Pazartesi'nin ilk işini bugün yaz.
+
+Hafta "bugün ne çalışsam?" diye düşünerek başlamasın. Pazar akşamı 3 satırlık bir kart yaz:
+1) İş: tek konu, net sayı (örnek: üslü sayılar, 30 soru).
+2) Saat: gün ve başlangıç saati (örnek: Pazartesi 19.00).
+3) Bitiş işareti: ne olunca bitti sayacaksın (örnek: 30 soru çözüldü, yanlışlar işaretlendi).
+
+Pazartesi'nin ilk işin ne? Yoruma yaz.
+Kartı yazarken bakmak için kaydet.
+
+Netim'de ilk işini planına ekle, bitirince işaretle; yanlışların Yanlış kartı ve aralıklı tekrarla geri gelsin. Denemeni girerek başla.
+Sorun mu var? Profildeki "Mesaj" tuşuna yaz.
+
+#yks #tyt #lgs
