@@ -1,0 +1,12 @@
+Netim'de deneme eklemek ders ders ilerler.
+Doğru ve yanlışı seç; boş ve net kendiliğinden hesaplanır.
+Sıradaki ders otomatik gelir, özette tüm netlerin tek yerde.
+
+Denemeni girerek başla.
+Sorun mu var? Profildeki "Mesaj" tuşuna yaz.
+
+Not: Videodaki ekran, uygulama tasarım ekranıdır; isim ve sayılar örnektir.
+
+#yks #lgs #tyt
+
+SES: yok (sessiz, alt yazılı video). Kaynak tuval: "Deneme ekle v2 tuvali".
